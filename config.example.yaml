@@ -1,0 +1,10 @@
+local_port: 9000
+mqtt_broker: broker.emqx.io
+mqtt_port: 1883
+mqtt_user: your_mqtt_user
+mqtt_pass: your_mqtt_pass
+mqtt_topic: your_mqtt_topic
+use_tls: false
+ca_cert_path: ./path_to_ca_cert.pem
+target_webhook_url: http://your_webhook_url
+client_id: your_client_id
